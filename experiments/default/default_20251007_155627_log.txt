@@ -1,0 +1,4 @@
+[2025-10-07 15:56:27.%f] [INFO] MQTT client loop started
+[2025-10-07 15:56:28.%f] [ERROR] Failed to connect to MQTT broker, return code 5
+[2025-10-07 15:56:33.%f] [INFO] Shutting down...
+[2025-10-07 15:56:33.%f] [INFO] === EXPERIMENT ENDED ===

@@ -1,0 +1,51 @@
+[2025-10-07 16:17:13.%f] [INFO] MQTT client loop started
+[2025-10-07 16:17:14.%f] [INFO] Connected to MQTT broker at broker.hivemq.com
+[2025-10-07 16:17:14.%f] [INFO] Subscribed to robust_lora/data/# topics
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/200/packet | time=2544706,src=9,dest=200,ttl=3,id=22825,payload=test data
+[2025-10-07 16:17:14.%f] [INFO] PKT_22825 | packet | Node9 | TTL=3
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/2/drop | time=2060440,reason=ttl_expired,src=51,dest=9,ttl=0,id=13132,tx_time=2538764,latency=4294488972,rssi=-118.0,snr=-1.8
+[2025-10-07 16:17:14.%f] [INFO] PKT_13132 | drop | Node51 | TTL=0
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/21/drop | time=2352603,reason=ttl_expired,src=51,dest=9,ttl=0,id=13132,tx_time=2538764,latency=4294781135,rssi=-113.0,snr=2.8
+[2025-10-07 16:17:14.%f] [INFO] PKT_13132 | drop | Node51 | TTL=0
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/11/drop | time=9117,reason=ttl_expired,src=0,dest=0,ttl=0,id=0,tx_time=0,latency=9117,rssi=-113.0,snr=2.8
+[2025-10-07 16:17:14.%f] [INFO] PKT_0 | drop | Node0 | TTL=0
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/75/packet | time=41504,src=9,dest=75,ttl=3,id=2358,tx_time=4305616,latency=4290703184,payload=test data,rssi=-119.0,snr=-3.0
+[2025-10-07 16:17:14.%f] [INFO] PKT_2358 | packet | Node9 | TTL=3
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/71/sent | time=1758086422,src=71,dest=1,ttl=10,id=3712,payload=test data
+[2025-10-07 16:17:14.%f] [INFO] PKT_3712 | sent | Node71 | TTL=10
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/11/packet | time=9343,src=51,dest=9,ttl=3,id=13131,tx_time=2537428,latency=4292439211,payload=test data,rssi=-119.0,snr=-3.0
+[2025-10-07 16:17:14.%f] [INFO] PKT_13131 | packet | Node51 | TTL=3
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/71/packet | time=610764,src=142,dest=91,ttl=5,id=43517,payload=
+[2025-10-07 16:17:14.%f] [INFO] PKT_43517 | packet | Node142 | TTL=5
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/9/drop | time=1780334,reason=ttl_expired,src=131,dest=110,ttl=0,id=25972,tx_time=1952539680,latency=2344207950,rssi=-115.0,snr=1.0
+[2025-10-07 16:17:14.%f] [INFO] PKT_25972 | drop | Node131 | TTL=0
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/2/packet | time=2060439,src=51,dest=9,ttl=0,id=13132,tx_time=2538764,latency=4294488971,payload=test data,rssi=-118.0,snr=-1.8
+[2025-10-07 16:17:14.%f] [INFO] PKT_13132 | packet | Node51 | TTL=0
+[2025-10-07 16:17:14.%f] [INFO] Saved 10 packets to experiments/default/default_20251007_161713_packets.csv
+[2025-10-07 16:17:14.%f] [INFO] Saved 8 traceroutes to experiments/default/default_20251007_161713_traceroutes.csv
+[2025-10-07 16:17:14.%f] [INFO] Saved forwarding analysis to experiments/default/default_20251007_161714_forwarding_analysis.csv
+[2025-10-07 16:17:14.%f] [INFO] Saved 8 traceroutes to experiments/default/default_20251007_161713_traceroutes.csv
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/21/packet | time=2352602,src=51,dest=9,ttl=0,id=13132,tx_time=2538764,latency=4294781134,payload=test data,rssi=-113.0,snr=2.8
+[2025-10-07 16:17:14.%f] [INFO] PKT_13132 | packet | Node51 | TTL=0
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/9/packet | time=1793246,src=51,dest=9,ttl=0,id=13132,tx_time=2538764,latency=4294221778,payload=test data,rssi=-116.0,snr=-1.0
+[2025-10-07 16:17:14.%f] [INFO] PKT_13132 | packet | Node51 | TTL=0
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/0/sent | time=1758089903,src=0,dest=1,ttl=10,id=9000,payload=test data
+[2025-10-07 16:17:14.%f] [INFO] PKT_9000 | sent | Node0 | TTL=10
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/75/sent | time=107675,src=75,dest=255,ttl=1,id=9999,payload=TEST
+[2025-10-07 16:17:14.%f] [INFO] PKT_9999 | sent | Node75 | TTL=1
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/75/drop | time=106253,reason=ttl_expired,src=75,dest=9,ttl=0,id=19211,tx_time=105453,latency=800,rssi=-117.0,snr=-1.2
+[2025-10-07 16:17:14.%f] [INFO] PKT_19211 | drop | Node75 | TTL=0
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/51/drop | time=2539561,reason=ttl_expired,src=51,dest=9,ttl=0,id=13132,tx_time=2538764,latency=797,rssi=-113.0,snr=2.2
+[2025-10-07 16:17:14.%f] [INFO] PKT_13132 | drop | Node51 | TTL=0
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/11/sent | time=555071,src=11,dest=1,ttl=3,id=7049,payload=test data
+[2025-10-07 16:17:14.%f] [INFO] PKT_7049 | sent | Node11 | TTL=3
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/51/packet | time=2526631,src=131,dest=110,ttl=0,id=25972,tx_time=1952539680,latency=2344954247,payload=a,rssi=-113.0,snr=2.0
+[2025-10-07 16:17:14.%f] [INFO] PKT_25972 | packet | Node131 | TTL=0
+[2025-10-07 16:17:14.%f] [DEBUG] MQTT | robust_lora/data/node/74/sent | time=1758043747,src=74,dest=1,ttl=10,id=13178,payload=test data
+[2025-10-07 16:17:14.%f] [INFO] PKT_13178 | sent | Node74 | TTL=10
+[2025-10-07 16:17:20.%f] [INFO] Shutting down...
+[2025-10-07 16:17:21.%f] [INFO] Saved 19 packets to experiments/default/default_20251007_161713_packets.csv
+[2025-10-07 16:17:21.%f] [INFO] Saved 13 traceroutes to experiments/default/default_20251007_161713_traceroutes.csv
+[2025-10-07 16:17:21.%f] [INFO] Saved forwarding analysis to experiments/default/default_20251007_161721_forwarding_analysis.csv
+[2025-10-07 16:17:21.%f] [INFO] Saved 13 traceroutes to experiments/default/default_20251007_161713_traceroutes.csv
+[2025-10-07 16:17:21.%f] [INFO] === EXPERIMENT ENDED ===

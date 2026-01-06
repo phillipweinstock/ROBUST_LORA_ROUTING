@@ -1,0 +1,22 @@
+[2025-10-07 16:45:26.%f] [INFO] MQTT client loop started
+[2025-10-07 16:45:27.%f] [INFO] Connected to MQTT broker at broker.hivemq.com
+[2025-10-07 16:45:27.%f] [INFO] Subscribed to robust_lora/data/# topics
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/200/packet | time=2544706,src=9,dest=200,ttl=3,id=22825,payload=test data
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/2/drop | time=9757,reason=ttl_expired,src=0,dest=0,ttl=0,id=0,tx_time=0,latency=9757,rssi=-112.0,snr=3.8
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/21/drop | time=3422314,reason=ttl_expired,src=51,dest=9,ttl=0,id=13129,tx_time=3608485,latency=4294781125,rssi=-122.0,snr=-6.5
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/11/drop | time=9117,reason=ttl_expired,src=0,dest=0,ttl=0,id=0,tx_time=0,latency=9117,rssi=-113.0,snr=2.8
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/75/packet | time=41504,src=9,dest=75,ttl=3,id=2358,tx_time=4305616,latency=4290703184,payload=test data,rssi=-119.0,snr=-3.0
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/71/sent | time=1758086422,src=71,dest=1,ttl=10,id=3712,payload=test data
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/11/packet | time=9343,src=51,dest=9,ttl=3,id=13131,tx_time=2537428,latency=4292439211,payload=test data,rssi=-119.0,snr=-3.0
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/71/packet | time=610764,src=142,dest=91,ttl=5,id=43517,payload=
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/9/drop | time=327599,reason=ttl_expired,src=1,dest=2,ttl=0,id=13113,tx_time=3544382,latency=4291750513,rssi=-122.0,snr=-5.8
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/2/packet | time=9756,src=0,dest=0,ttl=0,id=0,tx_time=0,latency=9756,payload=,rssi=-112.0,snr=3.8
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/21/packet | time=3422312,src=51,dest=9,ttl=0,id=13129,tx_time=3608485,latency=4294781123,payload=test data,rssi=-122.0,snr=-6.5
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/9/packet | time=391695,src=51,dest=9,ttl=0,id=13129,tx_time=3608485,latency=4291750506,payload=test data,rssi=-114.0,snr=2.0
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/0/sent | time=1758089903,src=0,dest=1,ttl=10,id=9000,payload=test data
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/75/sent | time=107675,src=75,dest=255,ttl=1,id=9999,payload=TEST
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/75/drop | time=106253,reason=ttl_expired,src=75,dest=9,ttl=0,id=19211,tx_time=105453,latency=800,rssi=-117.0,snr=-1.2
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/51/drop | time=3609271,reason=ttl_expired,src=51,dest=9,ttl=0,id=13129,tx_time=3608485,latency=786,rssi=-111.0,snr=4.2
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/11/sent | time=555071,src=11,dest=1,ttl=3,id=7049,payload=test data
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/51/packet | time=3545167,src=1,dest=2,ttl=0,id=13113,tx_time=3544382,latency=785,payload=test data,rssi=-111.0,snr=2.8
+[2025-10-07 16:45:27.%f] [DEBUG] MQTT | robust_lora/data/node/74/sent | time=1758043747,src=74,dest=1,ttl=10,id=13178,payload=test data

@@ -1,0 +1,17 @@
+[2025-10-07 16:45:39.%f] [INFO] === NEW EXPERIMENT: C1_0_25 ===
+[2025-10-07 16:45:39.%f] [INFO] Start time: 2025-10-07T16:45:39.583896
+[2025-10-07 16:45:39.%f] [INFO] Data file: experiments/C1_0_25/C1_0_25_20251007_164539_packets.csv
+[2025-10-07 16:45:39.%f] [INFO] Traceroute file: experiments/C1_0_25/C1_0_25_20251007_164539_traceroutes.csv
+[2025-10-07 16:45:39.%f] [INFO] Log file: experiments/C1_0_25/C1_0_25_20251007_164539_log.txt
+[2025-10-07 16:45:45.%f] [INFO] CMD | Node 0 | set_dest=9
+[2025-10-07 16:45:51.%f] [INFO] CMD | Node 0 | set_tx_rate=0.25
+[2025-10-07 16:45:58.%f] [INFO] CMD | Node 0 | set_txpower=22
+[2025-10-07 16:46:06.%f] [INFO] CMD | Node 0 | ignore_self_on
+[2025-10-07 16:46:32.%f] [INFO] DATA COLLECTION STARTED
+[2025-10-07 16:46:35.%f] [INFO] CMD | Node 51 | start_tx
+[2025-10-07 16:47:31.%f] [INFO] CMD | Node 0 | default
+[2025-10-07 16:47:36.%f] [INFO] CMD | Node 0 | set_tx_rate=1
+[2025-10-07 16:47:44.%f] [INFO] CMD | Node 0 | set_dest=9
+[2025-10-07 16:47:46.%f] [INFO] CMD | Node 0 | start_tx
+[2025-10-07 16:53:48.%f] [INFO] Shutting down...
+[2025-10-07 16:53:48.%f] [INFO] === EXPERIMENT ENDED ===

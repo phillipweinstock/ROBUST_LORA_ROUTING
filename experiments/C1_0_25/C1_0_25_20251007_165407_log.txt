@@ -1,0 +1,18 @@
+[2025-10-07 16:54:07.%f] [INFO] === NEW EXPERIMENT: C1_0_25 ===
+[2025-10-07 16:54:07.%f] [INFO] Start time: 2025-10-07T16:54:07.802514
+[2025-10-07 16:54:07.%f] [INFO] Data file: experiments/C1_0_25/C1_0_25_20251007_165407_packets.csv
+[2025-10-07 16:54:07.%f] [INFO] Traceroute file: experiments/C1_0_25/C1_0_25_20251007_165407_traceroutes.csv
+[2025-10-07 16:54:07.%f] [INFO] Log file: experiments/C1_0_25/C1_0_25_20251007_165407_log.txt
+[2025-10-07 16:54:17.%f] [INFO] CMD | Node 0 | set_tx_rate=0.25
+[2025-10-07 16:54:23.%f] [INFO] CMD | Node 0 | set_dest=9
+[2025-10-07 16:54:27.%f] [INFO] CMD | Node 51 | start_tx
+[2025-10-07 16:54:53.%f] [INFO] DATA COLLECTION STARTED
+[2025-10-07 16:55:12.%f] [INFO] DATA COLLECTION STARTED
+[2025-10-07 16:56:18.%f] [INFO] DATA COLLECTION STARTED
+[2025-10-07 16:56:26.%f] [INFO] CMD | Node 0 | set_tx_rate=0.25
+[2025-10-07 16:56:30.%f] [INFO] CMD | Node 51 | start_tx
+[2025-10-07 16:56:37.%f] [INFO] CMD | Node 0 | set_dest=9
+[2025-10-07 16:56:49.%f] [INFO] CMD | Node 0 | set_tx_rate=5
+[2025-10-07 17:00:15.%f] [INFO] CMD | Node 0 | default
+[2025-10-07 17:00:22.%f] [INFO] CMD | Node 0 | set_tx_rate=0.25
+[2025-10-07 17:00:29.%f] [INFO] CMD | Node 0 | set_dest=9
